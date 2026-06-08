@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+      <rect width="400" height="400" fill="#f8f9fa"/>
+      <g transform="translate(200,200)">
+        <!-- Cylinder -->
+        <rect x="-30" y="-140" width="60" height="250" rx="8" fill="#e8e8e8" stroke="#999" stroke-width="1.5"/>
+        <ellipse cx="0" cy="-140" rx="30" ry="8" fill="#ddd" stroke="#999" stroke-width="1"/>
+        <ellipse cx="0" cy="110" rx="30" ry="8" fill="#ccc" stroke="#999" stroke-width="1"/>
+        <!-- Urine level -->
+        <rect x="-28" y="-40" width="56" height="148" rx="4" fill="#f5d76e" opacity="0.6"/>
+        <!-- Float -->
+        <rect x="-12" y="-120" width="24" height="140" rx="4" fill="#fff" stroke="#666" stroke-width="1.5"/>
+        <!-- Bulb -->
+        <ellipse cx="0" cy="30" rx="14" ry="20" fill="#fff" stroke="#666" stroke-width="1.5"/>
+        <circle cx="0" cy="35" r="6" fill="#555"/>
+        <!-- Scale markings -->
+        <line x1="-8" y1="-110" x2="8" y2="-110" stroke="#333" stroke-width="1"/>
+        <text x="14" y="-107" font-size="7" fill="#333" font-family="Arial">1.000</text>
+        <line x1="-8" y1="-90" x2="8" y2="-90" stroke="#333" stroke-width="1"/>
+        <text x="14" y="-87" font-size="7" fill="#333" font-family="Arial">1.010</text>
+        <line x1="-8" y1="-70" x2="8" y2="-70" stroke="#333" stroke-width="1"/>
+        <text x="14" y="-67" font-size="7" fill="#333" font-family="Arial">1.020</text>
+        <line x1="-8" y1="-50" x2="8" y2="-50" stroke="#333" stroke-width="1"/>
+        <text x="14" y="-47" font-size="7" fill="#333" font-family="Arial">1.030</text>
+      </g>
+      <text x="200" y="380" text-anchor="middle" font-size="16" fill="#333" font-family="Georgia" font-weight="bold">Urinometer</text>
+    </svg>

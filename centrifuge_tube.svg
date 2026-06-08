@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+      <rect width="400" height="400" fill="#f8f9fa"/>
+      <g transform="translate(200,40)">
+        <!-- Tube body -->
+        <path d="M-20,0 L-20,200 L-8,280 L8,280 L20,200 L20,0 Z" fill="#e0e8f0" stroke="#8899aa" stroke-width="1.5"/>
+        <!-- Rim -->
+        <ellipse cx="0" cy="0" rx="22" ry="6" fill="#d0d8e0" stroke="#8899aa" stroke-width="1.5"/>
+        <!-- Gradations -->
+        <line x1="-16" y1="40" x2="16" y2="40" stroke="#aaa" stroke-width="0.5"/>
+        <text x="22" y="44" font-size="7" fill="#888" font-family="Arial">15ml</text>
+        <line x1="-16" y1="80" x2="16" y2="80" stroke="#aaa" stroke-width="0.5"/>
+        <text x="22" y="84" font-size="7" fill="#888" font-family="Arial">10ml</text>
+        <line x1="-16" y1="120" x2="16" y2="120" stroke="#aaa" stroke-width="0.5"/>
+        <text x="22" y="124" font-size="7" fill="#888" font-family="Arial">5ml</text>
+        <!-- Sample -->
+        <path d="M-18,120 L-18,200 L-7,275 L7,275 L18,200 L18,120 Z" fill="#f5d76e" opacity="0.5"/>
+        <!-- Sediment -->
+        <path d="M-6,265 L-7,275 L7,275 L6,265 Z" fill="#c0392b" opacity="0.6"/>
+      </g>
+      <text x="200" y="370" text-anchor="middle" font-size="16" fill="#333" font-family="Georgia" font-weight="bold">Centrifuge Tube</text>
+    </svg>

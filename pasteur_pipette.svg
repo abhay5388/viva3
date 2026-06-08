@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+      <rect width="400" height="400" fill="#f8f9fa"/>
+      <g transform="translate(200,30)">
+        <!-- Rubber bulb -->
+        <ellipse cx="0" cy="25" rx="22" ry="30" fill="#e74c3c" stroke="#c0392b" stroke-width="1.5"/>
+        <ellipse cx="0" cy="15" rx="18" ry="12" fill="#ef5350" opacity="0.6"/>
+        <!-- Glass tube - top section -->
+        <rect x="-8" y="52" width="16" height="80" rx="2" fill="#e8e8e8" stroke="#aaa" stroke-width="1"/>
+        <!-- Taper -->
+        <path d="M-8,132 L-3,280 L3,280 L8,132 Z" fill="#e8e8e8" stroke="#aaa" stroke-width="1"/>
+        <!-- Tip -->
+        <path d="M-3,280 L-1,310 L1,310 L3,280 Z" fill="#ddd" stroke="#aaa" stroke-width="0.8"/>
+        <!-- Liquid inside -->
+        <rect x="-5" y="100" width="10" height="30" rx="1" fill="#3498db" opacity="0.3"/>
+        <path d="M-5,130 L-2,200 L2,200 L5,130 Z" fill="#3498db" opacity="0.25"/>
+      </g>
+      <text x="200" y="375" text-anchor="middle" font-size="14" fill="#333" font-family="Georgia" font-weight="bold">Pasteur Pipette</text>
+    </svg>
